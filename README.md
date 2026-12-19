@@ -1,5 +1,7 @@
 # gatorclaw-ps4-flasher
 
+**🇬🇧 English** · [🇩🇪 Deutsch](README.de.md)
+
 A cross-platform (Linux / macOS / Windows 10-11) firmware updater for the
 **Gator Claw** wired PS4 controller (Zeroplus `0c12:57a8`), reverse-engineered
 from the vendor's Windows-only updater. Plus full protocol/firmware
