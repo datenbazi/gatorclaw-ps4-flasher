@@ -1,0 +1,16 @@
+# Vendor firmware & updaters are copyrighted -- never commit them.
+*.exe
+*.bin
+*.hex
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+fwvenv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

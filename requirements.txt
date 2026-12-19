@@ -1,0 +1,7 @@
+# Cross-platform raw-HID backend (Linux / macOS / Windows).
+# The Linux /dev/hidraw fallback needs no packages, but hidapi is recommended.
+hidapi>=0.14
+
+# Only needed for the research/ tooling (firmware RE + turbo patch builder):
+#   capstone>=5.0      # Thumb disassembly (research/fw.py)
+#   keystone-engine    # Thumb assembly   (research/build_turbo.py)
